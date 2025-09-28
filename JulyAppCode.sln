@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JulyApp", "JulyApp\JulyApp.csproj", "{56C35403-BAE0-403B-8666-E0B1BB42A237}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SepApp", "SepApp\SepApp.csproj", "{4D73DB1B-C1FC-462B-912B-D6F27BB6539F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{56C35403-BAE0-403B-8666-E0B1BB42A237}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{56C35403-BAE0-403B-8666-E0B1BB42A237}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{56C35403-BAE0-403B-8666-E0B1BB42A237}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{56C35403-BAE0-403B-8666-E0B1BB42A237}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4D73DB1B-C1FC-462B-912B-D6F27BB6539F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4D73DB1B-C1FC-462B-912B-D6F27BB6539F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4D73DB1B-C1FC-462B-912B-D6F27BB6539F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4D73DB1B-C1FC-462B-912B-D6F27BB6539F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {57857C29-F1F0-4B97-AE63-95DDF5429163}
+	EndGlobalSection
+EndGlobal
